@@ -1,0 +1,9 @@
+Topology: ( 2 Nodes, 1 Edges )
+Model (1 - Loss): ( 2 1 )
+
+Nodes: ( 2 )
+0	1	1	1	-1
+1	1	1	1	-1
+
+Edges: ( 1 )
+0	0	1	1000.0	10.0	-1.0	-1.0
